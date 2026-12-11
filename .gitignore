@@ -1,0 +1,11 @@
+bin/
+obj/
+packages/
+mcp-config.json
+
+**/bin/
+**/obj/
+/packages/
+/dist/
+.vs/
+*.user
